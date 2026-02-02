@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Capitolo 10 — Comunicazione digitale e intelligenza artificiale | Mind-map ripasso</title>
+  <style>
+    :root {
+      --bg:#ffffff; --text:#111111; --muted:#444444;
+      --border:#e5e5e5; --shadow:0 1px 10px rgba(0,0,0,0.06);
+      --link:#1a73e8;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; background:var(--bg); color:var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      line-height:1.35;
+    }
+    a { color:var(--link); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .topbar {
+      position:sticky; top:0; z-index:5;
+      background:#fff; border-bottom:1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width:1100px; margin:0 auto; padding:12px 16px;
+      display:flex; gap:12px; align-items:center; flex-wrap:wrap;
+    }
+    header {
+      max-width:1100px; margin:0 auto; padding:18px 16px 10px;
+    }
+    h1 {
+      margin:0 0 6px 0;
+      font-size: clamp(20px, 3.2vw, 32px);
+      letter-spacing:-0.02em;
+    }
+    .subtitle { margin:0; color:var(--muted); font-size:14px; }
+    .grid {
+      max-width:1100px; margin:0 auto; padding:14px 16px 30px;
+      display:grid; grid-template-columns:repeat(12, 1fr); gap:12px;
+    }
+    .card {
+      grid-column: span 12;
+      border:1px solid var(--border);
+      border-radius:14px;
+      background:#fff;
+      box-shadow:var(--shadow);
+      padding:14px 14px 12px;
+    }
+    .node-title {
+      display:flex; align-items:baseline; justify-content:space-between;
+      gap:10px;
+    }
+    .node-title small {
+      color:#666; font-size:12px;
+      border:1px solid var(--border);
+      border-radius:999px;
+      padding:3px 8px;
+      white-space:nowrap;
+    }
+    h2 {
+      margin:0 0 8px 0;
+      font-size:16px;
+      letter-spacing:-0.01em;
+    }
+    ul { margin:0; padding-left:18px; }
+    li { margin:6px 0; }
+    .k {
+      display:inline-block;
+      padding:2px 8px;
+      border:1px solid var(--border);
+      border-radius:999px;
+      font-size:12px;
+      color:#222;
+      background:#fff;
+      margin:4px 6px 0 0;
+      white-space:nowrap;
+    }
+    .footer {
+      max-width:1100px; margin:0 auto; padding:0 16px 28px;
+      color:#666; font-size:12px;
+    }
+  </style>
+</head>
+<body>
+  <nav class="topbar" aria-label="Navigazione">
+    <div class="topbar-inner">
+      <a href="index.html">← Home</a>
+      <span style="color:#999">•</span>
+      <a href="MAPPA_INDICE.html">MAPPA_INDICE</a>
+      <span style="color:#999">•</span>
+      <span style="font-size:12px;padding:4px 10px;border:1px solid var(--border);border-radius:999px;color:#444;">Cap 10</span>
+    </div>
+  </nav>
+
+  <header>
+    <h1>Capitolo 10 — Comunicazione digitale e intelligenza artificiale</h1>
+    <p class="subtitle">Integrazione tra modelli psicosociali e IA per comunicazione alimentare personalizzata: predittori probabilistici, reinforcement learning e chatbot; rischi e opportunità della comunicazione digitale.</p>
+  </header>
+
+  <main class="grid">
+    <section class="card">
+      <div class="node-title">
+        <h2>Nucleo concettuale</h2>
+        <small>2–4 righe</small>
+      </div>
+      <ul>
+        <li>I modelli psicosociali del comportamento alimentare possono essere <b>tradotti</b> in modelli di IA per gestire <b>comunicazione automatica e personalizzata</b> (chatbot), adattata alle caratteristiche del destinatario.</li>
+        <li>Uno studio esemplare mostra come dati psicosociali + messaggi con framing diverso possano alimentare un <b>predittore causale/probabilistico</b> per selezionare il messaggio più efficace.</li>
+        <li>La comunicazione digitale offre opportunità (scala, profilazione, personalizzazione, feedback) ma anche rischi (diritti, manipolazione, trasparenza, sicurezza, contesto) che richiedono consapevolezza e regolamentazione.</li>
+      </ul>
+    </section>
+
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>1) Idea guida: modelli psicosociali → strategie automatiche</h2>
+        <small>10.1</small>
+      </div>
+      <ul><li>I modelli che spiegano scelte e cambiamento (cap.2–9) possono essere <b>formalizzati</b> e usati come base per sistemi di IA che gestiscono <b>interazioni personalizzate</b>.</li>
+<li>Obiettivo: una comunicazione digitale ‘felice’ = <b>efficace</b> e <b>apprezzata</b>, in sintonia con bisogni e risorse del destinatario (cap.9).</li>
+<li>Scenario motivante (p.1): un ‘assistente’ sempre accessibile (chatbot) che offre la frase giusta nel momento critico con tono non pedagogico.</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>2) Studio-ponte psicologia ↔ IA: disegno in 3 fasi (Catellani et al., 2022)</h2>
+        <small>pp.2–4</small>
+      </div>
+      <ul><li><b>Tempo 1</b>: misure psicosociali antecedenti dell’intenzione di consumare carne rossa.</li>
+<li><b>Invio messaggi</b>: esposizione randomizzata a diverse formulazioni (prefattuali + framing di sensibilità agli esiti).</li>
+<li><b>Tempo 2</b>: misure di reazione ai messaggi (coinvolgimento, elaborazione) e nuova intenzione → stima del cambiamento (T1 − T2).</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>3) Variabili misurate al Tempo 1: TPB + estensioni</h2>
+        <small>p.2</small>
+      </div>
+      <ul><li>Dimensioni TPB: <b>atteggiamento</b>, <b>norma soggettiva</b>, <b>controllo percepito</b>, <b>intenzione</b>, <b>comportamento passato</b> (rimando cap.2.3).</li>
+<li><b>Focus regolatorio</b> promozione/prevenzione (rimando cap.9).</li>
+<li>Percezioni di rischio: <b>suscettibilità</b> e <b>severità</b> di problemi di salute legati alla carne rossa.</li>
+<li>Altre dimensioni: <b>passione per il cibo</b>, <b>piacere edonico</b> della carne rossa, percezione <b>benefici</b> (riduzione) e <b>rischi</b> (eccesso).</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>4) Disimpegno morale: 3 forme operative</h2>
+        <small>p.3</small>
+      </div>
+      <ul><li><b>Diffusione di responsabilità</b>: “non serve che io riduca se gli altri non lo fanno”.</li>
+<li><b>Desensibilizzazione</b>: normalizzazione di morte/sofferenza animale a fini alimentari.</li>
+<li><b>Negazione delle conseguenze</b>: minimizzare effetti su ambiente, salute pubblica, benessere animale.</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>5) Invio messaggi: prefattuali + framing (Tab. 10.1)</h2>
+        <small>pp.3–4</small>
+      </div>
+      <ul><li>Formulazione <b>prefattuale</b> (‘Se… allora…’) per legare scelta a conseguenze (richiamo cap.8.5).</li>
+<li>Quattro versioni con <b>framing di sensibilità agli esiti</b> (cap.8.7): <b>guadagno</b>, <b>non perdita</b>, <b>non guadagno</b>, <b>perdita</b>.</li>
+<li>Esempi (Tab. 10.1, pp.3–4): ridurre carne → migliorare funzionamento intestino/cuore/arterie/stomaco; aumentare carne → peggiorare/danneggiare (o ‘perdere l’occasione’).</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>6) Dati → predittore probabilistico: Graphical Causal Model (GCM)</h2>
+        <small>p.4</small>
+      </div>
+      <ul><li>I dati sono usati per apprendere struttura e parametri di un <b>predittore probabilistico</b> chiamato <b>graphical causal model (GCM)</b>.</li>
+<li>Scopo: stimare (a) impatto dei diversi antecedenti psicosociali; (b) probabilità di efficacia di ciascun tipo di messaggio in base al profilo del destinatario.</li>
+<li>Il GCM può essere base per strategie automatizzate con <b>deep reinforcement learning</b>: selezione dinamica del messaggio più utile.</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>7) Figura 10.1: cosa determina l’efficacia dei messaggi</h2>
+        <small>pp.5–6</small>
+      </div>
+      <ul><li>La figura rappresenta: probabilità di livelli basso/medio/alto delle variabili (T1) → tipo di messaggio → elaborazione → cambiamento di intenzione (T1−T2) e <b>utilità attesa</b>.</li>
+<li>Effetti diretti (indipendenti dall’elaborazione): <b>severità dei rischi</b> e <b>focus di prevenzione</b> riducono intenzione; <b>diffusione di responsabilità</b> la aumenta.</li>
+<li>Effetti mediati da elaborazione sistematica: <b>passione per informazioni nutrizionali</b>, <b>focus di promozione</b>, <b>controllo percepito</b> e sensibilità alle conseguenze su natura/salute/animali aumentano elaborazione e favoriscono riduzione dell’intenzione.</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>8) Profili ‘più persuadibili’ per tipo di framing (soft clustering)</h2>
+        <small>p.6</small>
+      </div>
+      <ul><li><b>Guadagno</b>: media intenzione, prevenzione intermedia, forte preoccupazione per la salute.</li>
+<li><b>Non perdita</b>: bassa intenzione, alta prevenzione, forte preoccupazione per la salute.</li>
+<li><b>Non guadagno</b>: media intenzione, bassa prevenzione, forte preoccupazione per la salute.</li>
+<li><b>Perdita</b>: alta intenzione, orientamento alla prevenzione, forte preoccupazione per la salute.</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>9) Due casi-limite: tutti i messaggi vs nessun messaggio</h2>
+        <small>p.7</small>
+      </div>
+      <ul><li><b>Tutti i messaggi</b>: alta intenzione, orientamento alla prevenzione, ma bassa preoccupazione per la salute → persuasi in modo simile indipendentemente dal framing.</li>
+<li><b>Nessun messaggio</b>: bassa intenzione, bassa prevenzione, bassa preoccupazione salute → oppositivi e difficili da convincere con questi messaggi.</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>10) Chatbot: definizione e evoluzione funzionale</h2>
+        <small>10.2 (pp.7–8)</small>
+      </div>
+      <ul><li>Chatbot = agente conversazionale: decodifica input testuali e produce output sensati orientati a uno scopo.</li>
+<li>Evoluzione nel dominio alimentare: (1) assistente ‘notifiche’/promemoria; (2) risposte a FAQ; (3) chatbot <b>contestuali</b> che memorizzano interazioni e le usano nelle conversazioni successive.</li>
+<li>Obiettivo attuale: instaurare e mantenere una <b>relazione efficace</b> con l’utente.</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>11) Strategie relazionali per aumentare fiducia e adesione</h2>
+        <small>p.8</small>
+      </div>
+      <ul><li>Strategie chiave: <b>empatia</b>, <b>umorismo</b>, <b>self-disclosure</b> (rivelazione di sé) per aumentare affidabilità percepita (Bickmore et al., 2005).</li>
+<li>Se il chatbot è percepito come degno di fiducia, la relazione sostiene meglio gli obiettivi per cui il chatbot è programmato (Sillice et al., 2018).</li>
+<li>La personalizzazione della modalità di interazione potenzia l’efficacia (Kowatsch et al., 2017; Stein-Brooks, 2017; Zhang et al., 2020).</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>12) Personalizzazione ‘dialogica’: domande iniziali e adattamento</h2>
+        <small>Fig. 10.2</small>
+      </div>
+      <ul><li>Il chatbot può profilare con poche domande iniziali (es. focus regolatorio, preoccupazione salute) e poi selezionare le domande successive in modo adattivo.</li>
+<li>Figura 10.2 (p.9): esempio in cui risposte diverse (pressione, salute ideale, colpa) portano a messaggi diversi (energia vs stanchezza legata a verdure).</li>
+<li>Obiettivo: aumentare probabilità che l’intervento sia <b>apprezzato</b> e <b>convincente</b>.</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>13) Personalizzazione ‘data-driven’: background + dati contestuali</h2>
+        <small>p.9</small>
+      </div>
+      <ul><li>Un chatbot potrebbe conoscere background: caratteristiche sociodemografiche, tratti, ambiente di vita.</li>
+<li>Integrazione con <b>sensori indossabili</b> e strumenti digitali (es. dati comportamentali) per profilazione più ricca.</li>
+<li>Principio: interventi più efficaci quando adattano le strategie di cambiamento al <b>background unico</b> dell’utente.</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>14) Architetture conversazionali: stato finito vs apprendimento vs ibrido</h2>
+        <small>p.10</small>
+      </div>
+      <ul><li>Molti chatbot: <b>sistemi a stato finito</b> (dialoghi predefiniti) → limiti: bisogna esplicitare tutti i percorsi possibili.</li>
+<li>Approccio alternativo: apprendimento da grandi basi di conversazioni reali → vantaggio: varietà di percorsi senza definizione esplicita; limite: dati difficili da reperire e non sostituiscono teorie/psicologia sociale.</li>
+<li>Direzione di ricerca: <b>tecniche ibride</b> in cui l’apprendimento automatico fa leva su modelli formalizzati (es. predittori probabilistici come GCM).</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>15) Rischi della comunicazione digitale: perché serve regolamentare</h2>
+        <small>10.3 (pp.10–11)</small>
+      </div>
+      <ul><li>La comunicazione automatica non è esente da rischi e richiede regolamentazione (Commissione europea, 2021).</li>
+<li><b>Lesione di diritti e libertà</b>: raccolta/conservazione massiva di dati; esempio: identificazione biometrica remota in tempo reale → sensazione di sorveglianza.</li>
+<li><b>Uso manipolatorio</b>: tecniche subliminali o sfruttamento di vulnerabilità (età, disabilità fisiche/mentali).</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>16) Altri rischi: trasparenza, cybersecurity, limiti funzionali</h2>
+        <small>pp.11–12</small>
+      </div>
+      <ul><li><b>Mancanza di trasparenza e verifica</b>: algoritmi devono essere spiegabili e controllati periodicamente per evitare drift e incoerenza con bisogni degli utenti.</li>
+<li><b>Cybersecurity</b>: possibile ‘backdoor’ per attacchi hacker con rischio per dati e privacy.</li>
+<li><b>Mancata comprensione del contesto</b>: risposte basate su keyword possono interrompere dialogo o dare raccomandazioni irrilevanti/inappropriate.</li>
+<li><b>Limitata utilità</b> se il chatbot non accede a dati rilevanti (es. condizioni mediche, piani nutrizionali) integrati in un ecosistema più ampio.</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>17) Opportunità: cambiamento su larga scala</h2>
+        <small>10.4 (p.12)</small>
+      </div>
+      <ul><li>Integrazione psicologia sociale + IA → possibilità di promuovere cambiamento alimentare su <b>larga scala</b>, in breve tempo e a costi ridotti.</li>
+<li>Tre vantaggi chiave: (1) profilazione veloce e articolata; (2) personalizzazione accurata; (3) continua raccolta di dati e feedback (par. 10.4).</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>18) Profilazione veloce e articolata: fonti di dati</h2>
+        <small>p.12</small>
+      </div>
+      <ul><li>Integra questionari psicologici con dati comportamentali (es. fitness tracker) e dati online (es. acquisti, luoghi visitati).</li>
+<li>Permette di stimare caratteristiche rilevanti (abitudini, focus regolatorio, preoccupazione salute) anche quando non sono tutte direttamente disponibili.</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>19) Personalizzazione accurata: efficacia + prevenzione del rifiuto</h2>
+        <small>p.12</small>
+      </div>
+      <ul><li>Modulare contenuto/valenza/formulazione in base al profilo aumenta efficacia e riduce reazioni di rifiuto (collegamento cap.9).</li>
+<li>Le ‘tracce’ online possono essere usate per feedback (es. impatto ambientale degli acquisti) o suggerimenti contestuali (es. ristoranti con protocolli di cucina sana/sostenibile).</li>
+<li>Personalizzazione può essere avviata sia dal chatbot sia dall’utente (richiesta di feedback/consigli).</li></ul>
+    </section>
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>20) Continua raccolta di dati: monitoraggio e interventi ecologici</h2>
+        <small>p.13</small>
+      </div>
+      <ul><li>La psicologia sociale offre modelli; l’IA consente <b>raccolta continua</b> di dati prima/durante/dopo l’intervento.</li>
+<li>Possibilità di: monitorare comportamenti, verificare progressi verso obiettivi e fornire feedback utili a incentivare il cambiamento (richiamo cap.6).</li>
+<li>Conclusione: integrare psicologia+IA per interventi su larga scala, riducendo diseguaglianze di accesso alle competenze, con pieno rispetto di valori e dignità delle persone.</li></ul>
+    </section>
+    
+
+    <section class="card">
+      <div class="node-title">
+        <h2>Parole-ancora da esame</h2>
+        <small>keyword + uso</small>
+      </div>
+      <div><span class="k">GCM (graphical causal model)</span><span class="k">deep reinforcement learning</span><span class="k">messaggi prefattuali ‘Se… allora…’</span><span class="k">framing: guadagno / non perdita / non guadagno / perdita</span><span class="k">soft clustering (profili)</span><span class="k">chatbot contestuale</span><span class="k">empatia + umorismo + self-disclosure</span><span class="k">sistemi a stato finito</span><span class="k">tecniche ibride (modelli + ML)</span><span class="k">trasparenza / spiegabilità</span><span class="k">cybersecurity</span><span class="k">profilazione + personalizzazione</span></div>
+      <ul style="margin-top:10px"><li>Quando spieghi l’IA nel corso: parti da <b>modelli psicosociali → formalizzazione → selezione adattiva del messaggio</b> (GCM/RL).</li><li>Per i messaggi: descrivi sia la <b>struttura prefattuale</b> sia il <b>framing</b>, e collega ogni framing ai profili più persuadibili.</li><li>Per i chatbot: usa la triade <b>funzione (informativa) → relazione (fiducia) → personalizzazione (profilo + dati)</b>.</li><li>Per la parte etica: elenca rischi in modo sistematico (diritti, manipolazione, trasparenza, cybersecurity, contesto, dati) e chiudi con opportunità/condizioni di uso responsabile.</li></ul>
+    </section>
+
+    <section class="card">
+      <div class="node-title">
+        <h2>Collegamenti utili</h2>
+        <small>link concettuali</small>
+      </div>
+      <ul><li>Cap.2: TPB come base delle misure al Tempo 1 e come ponte verso modelli predittivi.</li><li>Cap.8: prefattuali e framing di sensibilità agli esiti (guadagno/perdita).</li><li>Cap.9: profilazione, focus regolatorio e personalizzazione sul destinatario.</li><li>Cap.7: credibilità/fonte e percorsi di elaborazione, utili per progettare il ‘tono’ del chatbot.</li><li>Cap.6: monitoraggio, feedback e formazione di nuove abitudini supportate digitalmente.</li></ul>
+    </section>
+  </main>
+
+  <div class="footer">
+    <div><b>Fonte:</b> Capitolo 10 “Comunicazione digitale e intelligenza artificiale” (PDF fornito). Nodi basati su: studio Catellani et al., 2022 (Tab. 10.1; Fig. 10.1–10.2), sezione chatbot (10.2), rischi (10.3) e opportunità (10.4).</div>
+  </div>
+</body>
+</html>

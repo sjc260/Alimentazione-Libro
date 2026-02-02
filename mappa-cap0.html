@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Capitolo 0 — Premessa | Mind-map ripasso</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #111111;
+      --muted: #444444;
+      --border: #e5e5e5;
+      --shadow: 0 1px 10px rgba(0,0,0,0.06);
+      --link: #1a73e8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      line-height: 1.35;
+    }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .crumbs {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+      font-size: 14px;
+    }
+    .crumbs .sep { color: #999; }
+    .badge {
+      font-size: 12px;
+      padding: 4px 10px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--muted);
+      background: #fff;
+    }
+    header {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 18px 16px 10px;
+    }
+    h1 {
+      font-size: clamp(20px, 3.2vw, 32px);
+      margin: 0 0 6px 0;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .grid {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 14px 16px 30px;
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 12px;
+    }
+    .card {
+      grid-column: span 12;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: #fff;
+      box-shadow: var(--shadow);
+      padding: 14px 14px 12px;
+    }
+    .card h2 {
+      margin: 0 0 8px 0;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+    }
+    ul { margin: 0; padding-left: 18px; }
+    li { margin: 6px 0; color: var(--text); }
+    .node-title {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .node-title small {
+      color: #666;
+      font-size: 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px 8px;
+      white-space: nowrap;
+    }
+    .k {
+      display: inline-block;
+      padding: 2px 8px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: 12px;
+      color: #222;
+      background: #fff;
+      margin: 4px 6px 0 0;
+      white-space: nowrap;
+    }
+    .two {
+      grid-column: span 12;
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 12px;
+    }
+    .span6 { grid-column: span 12; }
+    @media (min-width: 860px) {
+      .span6 { grid-column: span 6; }
+    }
+    .footer {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 16px 28px;
+      color: #666;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <nav class="topbar" aria-label="Navigazione">
+    <div class="topbar-inner">
+      <div class="crumbs">
+        <a href="index.html">← Home</a>
+        <span class="sep">•</span>
+        <a href="MAPPA_INDICE.html">MAPPA_INDICE</a>
+        <span class="sep">•</span>
+        <span class="badge">Cap 0</span>
+      </div>
+      <div class="badge">Mind-map • Template coerente</div>
+    </div>
+  </nav>
+
+  <header>
+    <h1>Capitolo 0 — Premessa</h1>
+    <p class="subtitle">Cornice del volume: cosa studia la psicologia sociale dell’alimentazione, perché le scelte alimentari cambiano e come la comunicazione (anche digitale/IA) può supportare salute, benessere e sostenibilità.</p>
+  </header>
+
+  <main class="grid">
+    <section class="card">
+      <div class="node-title">
+        <h2>Nucleo concettuale</h2>
+        <small>2–4 righe</small>
+      </div>
+      <ul>
+        <li>La <b>psicologia sociale dell’alimentazione</b> applica teorie e metodi della psicologia sociale per spiegare <b>scelte alimentari</b> e <b>cambiamento delle abitudini</b>.</li>
+        <li>Le scelte sono influenzate da fattori <b>cognitivi</b>, <b>emotivi</b>, <b>relazionali</b>, <b>valoriali</b> e <b>comportamentali</b> e si distribuiscono lungo più <b>fasi</b> (acquisto→consumo).</li>
+        <li>Un focus centrale del volume è la <b>comunicazione</b>: perché molte campagne falliscono e come progettare messaggi in sintonia con <b>risorse</b> e <b>motivazioni</b> del destinatario, includendo il tema del <b>digitale/IA</b>.</li>
+      </ul>
+    </section>
+
+    <section class="two">
+      <section class="card span6">
+        <div class="node-title">
+          <h2>Contesto della premessa (p. 1)</h2>
+          <small>scenario + domande</small>
+        </div>
+        <ul>
+          <li>Convivialità a tavola → la scelta del cibo emerge dentro interazioni sociali.</li>
+          <li>Focus su: preferenze/evitamenti, compagnia, luoghi di acquisto, spesa, qualità/estetica, salute e sostenibilità.</li>
+          <li>La psicologia sociale dell’alimentazione mira a spiegare queste variazioni e i processi sottostanti.</li>
+        </ul>
+      </section>
+
+      <section class="card span6">
+        <div class="node-title">
+          <h2>Cambiamento: condizioni di efficacia (p. 1)</h2>
+          <small>supporto mirato</small>
+        </div>
+        <ul>
+          <li>Il cambiamento passa da step/stadi e viene influenzato da informazioni, consigli ed esperienze altrui.</li>
+          <li>Supporto efficace solo se in sintonia con bisogni, desideri, motivazioni e volontà (anche non del tutto consapevole) dell’interlocutore.</li>
+          <li>Implica attenzione al destinatario già nella progettazione di comunicazione/intervento.</li>
+        </ul>
+      </section>
+    </section>
+
+    
+    <section class="card">
+      <div class="node-title">
+        <h2>1) Scena iniziale: convivialità e scelta</h2>
+        
+      </div>
+      <ul>
+        <li>La premessa parte da una situazione quotidiana: amici a tavola, cibo ‘appetitoso e ben presentato’, conversazione e ricordo positivo.</li>
+<li>Domanda-chiave: cosa può dirci la psicologia sociale dell’alimentazione sulle persone e sulle loro scelte?</li>
+<li>Le scelte includono: cosa mangiare vs cosa evitare; con chi mangiare; dove acquistare; quanto spendere; peso dato a qualità, estetica, salute, ‘leggerezza’, produzione sostenibile (ambiente e lavoratori).</li>
+      </ul>
+    </section>
+    <section class="card">
+      <div class="node-title">
+        <h2>2) Che cos’è la psicologia sociale dell’alimentazione</h2>
+        
+      </div>
+      <ul>
+        <li>È l’estensione di teorie e metodi della psicologia sociale allo studio delle scelte alimentari e dei loro cambiamenti.</li>
+<li>Considera congiuntamente fattori: cognitivi, emotivi, relazionali, valoriali e comportamentali (esplicitati nel testo).</li>
+<li>Si interessa sia al ‘perché’ (determinanti) sia al ‘come’ (processi) delle scelte e delle modifiche delle abitudini.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <div class="node-title">
+        <h2>3) Scelta alimentare come fenomeno multidimensionale</h2>
+        
+      </div>
+      <ul>
+        <li>Non riguarda solo nutrienti o preferenze: include pratiche e valutazioni (qualità, costo, estetica, salute, sostenibilità).</li>
+<li>Le scelte sono ‘situate’: dipendono da contesti (tavola, acquisto, interazioni) e vincoli/opportunità.</li>
+<li>Le decisioni si intrecciano con scopi personali (benessere) e scopi collettivi (ambiente, condizioni di lavoro).</li>
+      </ul>
+    </section>
+    <section class="card">
+      <div class="node-title">
+        <h2>4) Cambiare abitudini: il problema pratico</h2>
+        
+      </div>
+      <ul>
+        <li>Esempi citati: fare una dieta, diventare vegetariani, provare cibi mai assaggiati.</li>
+<li>Domande operative: ‘ci riuscirà?’; quali sono gli stadi/step prima che il cambiamento diventi reale?</li>
+<li>Quali informazioni, consigli ed esperienze altrui influenzano il percorso (supporto vs ostacolo)?</li>
+      </ul>
+    </section>
+    <section class="card">
+      <div class="node-title">
+        <h2>5) Il cambiamento è (anche) interazione e supporto</h2>
+        
+      </div>
+      <ul>
+        <li>La premessa sottolinea che il cambiamento può costruirsi in interazione e con il supporto degli altri.</li>
+<li>Ma il supporto funziona quando è in sintonia con bisogni dell’interlocutore, desideri, motivazioni e ciò che (più o meno consapevolmente) vuole.</li>
+<li>Implica: ascolto del destinatario e attenzione alle differenze individuali già nella progettazione di interventi/messaggi.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <div class="node-title">
+        <h2>6) Perché un volume su una disciplina ‘ancora mancante’</h2>
+        
+      </div>
+      <ul>
+        <li>Il testo presenta il volume come sistematico su una disciplina ancora poco consolidata (psicologia sociale dell’alimentazione).</li>
+<li>Obiettivo: raccontare contributi significativi della ricerca e mostrare quanto resta da indagare in un settore in parte inesplorato.</li>
+<li>Motivazione: primi risultati offrono indicazioni su come promuovere scelte alimentari ottimali per qualità della vita e dell’ambiente.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <div class="node-title">
+        <h2>7) Struttura del libro: Capitolo 1 (area di studio)</h2>
+        
+      </div>
+      <ul>
+        <li>Definisce l’area della psicologia sociale dell’alimentazione e i fattori alla base delle scelte e del loro cambiamento.</li>
+<li>Sottolinea l’importanza di integrare questo approccio con altre discipline che studiano le scelte alimentari (mediche, economiche, politiche, sociologiche…).</li>
+<li>Serve come ‘cornice teorica’ per leggere i capitoli successivi.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <div class="node-title">
+        <h2>8) Struttura del libro: Capitolo 2 (processi, abitudini e fasi)</h2>
+        
+      </div>
+      <ul>
+        <li>Focalizza i processi che regolano sviluppo di abitudini/comportamenti alimentari e i fattori personali/contestuali che rinforzano o modificano tali comportamenti.</li>
+<li>Introduce le fasi del rapporto con il cibo: dall’acquisto al trasporto, dalla conservazione alla preparazione e al consumo.</li>
+<li>Idea centrale: in ogni fase agiscono fattori psicosociali; molti verranno approfonditi dopo.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <div class="node-title">
+        <h2>9) Struttura del libro: Capitoli 3–6 (meccanismi psicosociali)</h2>
+        
+      </div>
+      <ul>
+        <li>Capitolo 3: fattori cognitivi → come otteniamo/interpretiamo/applichiamo informazioni sul cibo; motivi che guidano decisioni (es. salute, benessere, difesa dell’ambiente).</li>
+<li>Capitolo 4: emozioni e comportamento alimentare → legame spesso non del tutto consapevole; esiti talvolta positivi, talvolta sfavorevoli (es. usare il cibo per ridurre emozioni negative).</li>
+<li>Capitolo 5: influenza degli altri → stereotipi, norme, identità sociale e valori come costrutti chiave per capire le scelte.</li>
+<li>Capitolo 6: abitudini → esperienze passate che si riverberano sulle scelte future e automatismi difficili da modificare; attenzione ai passi che conducono a cambiamento riuscito.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <div class="node-title">
+        <h2>10) Struttura del libro: Capitoli 7–10 (comunicazione)</h2>
+        
+      </div>
+      <ul>
+        <li>Gli ultimi quattro capitoli sono dedicati alla comunicazione alimentare: come relazionarsi efficacemente con le persone per supportare scelte coerenti con risorse, salute e benessere.</li>
+<li>Premessa importante: ognuno è libero di fare ciò che vuole; la questione è come istituzioni/enti/aziende possano affiancare processi di cambiamento verso salute/benessere/sostenibilità.</li>
+<li>Nota critica: campagne pubbliche sulla sana alimentazione spesso non raggiungono il successo sperato perché la comunicazione non è in sintonia con risorse e motivazioni dei destinatari.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <div class="node-title">
+        <h2>11) Capitolo 7: elaborazione del messaggio e credibilità della fonte</h2>
+        
+      </div>
+      <ul>
+        <li>Analizza come avviene l’elaborazione di un messaggio in tema di alimentazione.</li>
+<li>Include il tema della credibilità delle fonti: dall’Organizzazione Mondiale della Sanità ai food influencer (esempi espliciti).</li>
+<li>La ‘fonte’ è centrale in ogni processo comunicativo, specialmente quando si parla di cibo (qualcosa che introduciamo nel corpo e che può far bene o danneggiare).</li>
+      </ul>
+    </section>
+    <section class="card">
+      <div class="node-title">
+        <h2>12) Capitolo 8: contenuti e stile dei messaggi</h2>
+        
+      </div>
+      <ul>
+        <li>Per essere efficaci, i messaggi devono far leva sui fattori psicosociali trattati nei capitoli precedenti.</li>
+<li>Le scelte di contenuto e la connotazione positiva/negativa del messaggio devono essere valutate attentamente.</li>
+<li>Implicazione: progettazione comunicativa = decisione strategica, non solo ‘buone intenzioni’.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <div class="node-title">
+        <h2>13) Capitolo 9: sintonia messaggio–destinatario</h2>
+        
+      </div>
+      <ul>
+        <li>Tema definito cruciale e delicato: la sintonia tra messaggio e destinatario.</li>
+<li>Differenze individuali citate: focus regolatorio, autoefficacia, valori (esempi del testo).</li>
+<li>Obiettivo: ‘ritagliare’ la comunicazione sull’interlocutore per aumentare la probabilità di uno scambio davvero ‘felice’.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <div class="node-title">
+        <h2>14) Capitolo 10: comunicazione digitale e intelligenza artificiale</h2>
+        
+      </div>
+      <ul>
+        <li>Domanda centrale: collaborazione tra psicologia sociale dell’alimentazione e IA per comunicazione in sintonia con le esigenze degli interlocutori.</li>
+<li>Analizza rischi e opportunità dei sistemi automatici a supporto delle scelte alimentari.</li>
+<li>Opportunità: raggiungere molte persone in breve tempo e con costi ridotti; arricchire/velocizzare la profilazione, modulare gli interventi su profili; fornire dati per monitorare in tempo reale il raggiungimento di obiettivi.</li>
+<li>Conclusione prospettica: lo sviluppo di nuove tecnologie, se guidato da conoscenza e rispetto delle esigenze delle persone, può valorizzarne l’umanità.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <div class="node-title">
+        <h2>15) A chi parla il volume (lettori e competenze)</h2>
+        
+      </div>
+      <ul>
+        <li>Gli autori considerano lettori con competenze/interessi diversi.</li>
+<li>Anche chi non ha familiarità con la psicologia può avvicinarsi: concetti definiti/spiegati e poi applicati allo specifico ambito delle scelte alimentari.</li>
+<li>Studenti di ambito psicologico o nutrizione: percorso sistematico per avvicinarsi a teorie e metodi della disciplina.</li>
+<li>Professionisti (medico, nutrizionista, politico, marketing…): ‘dritte’ per comprendere meccanismi complessi delle scelte alimentari.</li>
+<li>Lettore curioso: aumento di consapevolezza e controllo utili per uscire da schematismi e intraprendere cambiamento.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <div class="node-title">
+        <h2>Parole-ancora da esame</h2>
+        <small>keyword + uso</small>
+      </div>
+      <div>
+        <span class="k">psicologia sociale dell’alimentazione</span><span class="k">scelte alimentari</span><span class="k">fattori cognitivi</span><span class="k">fattori emotivi</span><span class="k">norme / identità / valori</span><span class="k">abitudini</span><span class="k">fasi (acquisto→consumo)</span><span class="k">comunicazione</span><span class="k">credibilità della fonte</span><span class="k">sintonia messaggio–destinatario</span><span class="k">focus regolatorio</span><span class="k">autoefficacia</span><span class="k">intelligenza artificiale</span><span class="k">profilazione / personalizzazione</span><span class="k">monitoraggio in tempo reale</span><span class="k">salute–benessere–sostenibilità</span>
+      </div>
+      <ul style="margin-top:10px">
+        <li>Apri molte risposte d’esame con la definizione operativa: <b>estensione della psicologia sociale</b> allo studio di <b>scelte alimentari</b> e <b>cambiamento</b>.</li><li>Quando descrivi un caso, nomina almeno 3 classi di determinanti: <b>cognitivi</b> (informazioni/motivi), <b>emotivi</b> (regolazione), <b>sociali</b> (norme/identità/valori).</li><li>Per la parte comunicazione, usa sempre la triade: <b>fonte</b> (credibilità) → <b>messaggio</b> (contenuti/stile, valenza) → <b>destinatario</b> (sintonia, differenze individuali).</li><li>Se citi digitale/IA, collega a: <b>personalizzazione</b> + <b>scalabilità</b> + <b>monitoraggio</b>, ma includi anche <b>rischi</b> e requisito etico di rispetto delle persone.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <div class="node-title">
+        <h2>Collegamenti utili</h2>
+        <small>link concettuali</small>
+      </div>
+      <ul>
+        <li>Cap.1 (Area di studio): riprende e definisce l’insieme di fattori citati in premessa (cognitivi, emotivi, relazionali, valoriali, comportamentali).</li><li>Cap.2 (Processi e fasi): utile per trasformare ‘scelta’ in una sequenza concreta (acquisto, trasporto, conservazione, preparazione, consumo).</li><li>Cap.3–4: micro-meccanismi (informazioni/interpretazioni vs emozioni/regolazione) che spiegano perché una scelta ‘sembra razionale’ ma non lo è sempre.</li><li>Cap.5–6: influenza sociale e automatismi → spiega perché cambiare è difficile anche quando lo desideriamo.</li><li>Cap.7–9: progettazione di messaggi efficaci (fonte, contenuto/stile, destinatario) e perché molte campagne falliscono se non sono in sintonia con risorse/motivazioni.</li><li>Cap.10: ponte con temi contemporanei (digitale/IA) per interventi scalabili ma da gestire con attenzione a rischi ed etica.</li>
+      </ul>
+    </section>
+  </main>
+
+  <div class="footer">
+    <div><b>Fonte:</b> Capitolo 0 “Premessa” (5 pagine) del PDF caricato. Pagina 1 introduce scenario e domande; pagine successive descrivono struttura dei capitoli e tema comunicazione/IA.</div>
+  </div>
+</body>
+</html>

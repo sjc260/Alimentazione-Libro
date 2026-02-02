@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MAPPA_INDICE — Titoli e key takeaways</title>
+  <style>
+    :root {
+      --bg:#ffffff; --text:#111111; --muted:#444444;
+      --border:#e5e5e5; --shadow:0 1px 10px rgba(0,0,0,0.06);
+      --link:#1a73e8;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; background:var(--bg); color:var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      line-height:1.35;
+    }
+    a { color:var(--link); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .topbar {
+      position:sticky; top:0; z-index:5;
+      background:#fff; border-bottom:1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width:1100px; margin:0 auto; padding:12px 16px;
+      display:flex; gap:12px; align-items:center; flex-wrap:wrap;
+    }
+    header {
+      max-width:1100px; margin:0 auto; padding:18px 16px 10px;
+    }
+    h1 {
+      margin:0 0 6px 0;
+      font-size: clamp(22px, 3.2vw, 34px);
+      letter-spacing:-0.02em;
+    }
+    .subtitle { margin:0; color:var(--muted); font-size:14px; }
+    .wrap {
+      max-width:1100px; margin:0 auto; padding:14px 16px 30px;
+      display:grid; grid-template-columns:repeat(12, 1fr); gap:12px;
+    }
+    .panel {
+      grid-column: span 12;
+      border:1px solid var(--border);
+      border-radius:14px;
+      background:#fff;
+      box-shadow:var(--shadow);
+      padding:14px 14px 12px;
+    }
+    .clusters {
+      display:grid; grid-template-columns:repeat(12, 1fr); gap:12px;
+    }
+    .cluster {
+      grid-column: span 12;
+      border:1px solid var(--border);
+      border-radius:14px;
+      background:#fff;
+      box-shadow:var(--shadow);
+      padding:14px 14px 12px;
+    }
+    .cluster h2 { margin:0 0 8px 0; font-size:16px; }
+    .cluster ul { margin:0; padding-left:18px; }
+    .cluster li { margin:6px 0; }
+    .cards {
+      display:grid; grid-template-columns:repeat(12, 1fr); gap:12px;
+    }
+    .card {
+      grid-column: span 12;
+      border:1px solid var(--border);
+      border-radius:14px;
+      background:#fff;
+      box-shadow:var(--shadow);
+      padding:14px 14px 12px;
+    }
+    .card-head {
+      display:flex; gap:12px; align-items:baseline; justify-content:space-between; flex-wrap:wrap;
+    }
+    h3 { margin:0 0 6px 0; font-size:16px; }
+    .takeaway { margin:0; color:#222; font-size:14px; }
+    .kw { margin-top:10px; }
+    .k {
+      display:inline-block;
+      padding:2px 8px;
+      border:1px solid var(--border);
+      border-radius:999px;
+      font-size:12px;
+      color:#222;
+      background:#fff;
+      margin:4px 6px 0 0;
+      white-space:nowrap;
+    }
+    .links a {
+      font-size:13px;
+      padding:6px 10px;
+      border:1px solid var(--border);
+      border-radius:999px;
+      background:#fff;
+      display:inline-block;
+    }
+    .footer {
+      max-width:1100px; margin:0 auto; padding:0 16px 28px;
+      color:#666; font-size:12px;
+    }
+  </style>
+</head>
+<body>
+  <nav class="topbar" aria-label="Navigazione">
+    <div class="topbar-inner">
+      <a href="index.html">← Home</a>
+      <span style="color:#999">•</span>
+      <span style="font-size:12px;padding:4px 10px;border:1px solid var(--border);border-radius:999px;color:#444;">MAPPA_INDICE</span>
+    </div>
+  </nav>
+
+  <header>
+    <h1>MAPPA_INDICE — Titoli e key takeaways</h1>
+    <p class="subtitle">Ripasso rapido: per ogni capitolo trovi 1 takeaway + 3 keyword e il link alla relativa mappa.</p>
+  </header>
+
+  <main class="wrap">
+    <section class="panel">
+      <h2 style="margin:0 0 8px 0; font-size:16px;">Cluster tematici (30–40 minuti)</h2>
+      <div class="clusters">
+        
+      <section class="cluster">
+        <h2>1) Fondamenti e modelli della scelta</h2>
+        <ul>
+          <li><a href="#cap0">Cap 0</a> — Premessa</li><li><a href="#cap1">Cap 1</a> — Area di studio</li><li><a href="#cap2">Cap 2</a> — Processi e fasi della scelta</li>
+        </ul>
+      </section>
+    
+
+      <section class="cluster">
+        <h2>2) Determinanti individuali</h2>
+        <ul>
+          <li><a href="#cap3">Cap 3</a> — Fattori cognitivi</li><li><a href="#cap4">Cap 4</a> — Fattori emotivi</li>
+        </ul>
+      </section>
+    
+
+      <section class="cluster">
+        <h2>3) Determinanti sociali e stabilità del comportamento</h2>
+        <ul>
+          <li><a href="#cap5">Cap 5</a> — Norme, identità e valori</li><li><a href="#cap6">Cap 6</a> — Abitudini e cambiamento dei comportamenti</li>
+        </ul>
+      </section>
+    
+
+      <section class="cluster">
+        <h2>4) Comunicazione e persuasione</h2>
+        <ul>
+          <li><a href="#cap7">Cap 7</a> — Comunicare la sana alimentazione</li><li><a href="#cap8">Cap 8</a> — Tipologie di messaggi</li><li><a href="#cap9">Cap 9</a> — Caratteristiche del destinatario</li>
+        </ul>
+      </section>
+    
+
+      <section class="cluster">
+        <h2>5) Digitale e IA</h2>
+        <ul>
+          <li><a href="#cap10">Cap 10</a> — Comunicazione digitale e IA</li>
+        </ul>
+      </section>
+    
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2 style="margin:0 0 8px 0; font-size:16px;">Capitoli</h2>
+      <div class="cards">
+        
+    <section class="card" id="cap0">
+      <div class="card-head">
+        <h3>Capitolo 0 — Premessa</h3>
+        <div class="links">
+          <a href="mappa-cap0.html">Apri mappa</a>
+        </div>
+      </div>
+      <p class="takeaway">Perché studiare psicologia dell’alimentazione: oggetti di studio, approccio interdisciplinare e cornice del corso.</p>
+      <div class="kw"><span class="k">oggetti di studio</span><span class="k">approccio psicosociale</span><span class="k">comportamenti alimentari</span></div>
+    </section>
+    
+
+    <section class="card" id="cap1">
+      <div class="card-head">
+        <h3>Capitolo 1 — Area di studio</h3>
+        <div class="links">
+          <a href="mappa-cap1.html">Apri mappa</a>
+        </div>
+      </div>
+      <p class="takeaway">Quadro teorico della psicologia dell’alimentazione: determinanti multi-livello e modelli integrati delle scelte alimentari.</p>
+      <div class="kw"><span class="k">determinanti</span><span class="k">modelli integrati</span><span class="k">scelta alimentare</span></div>
+    </section>
+    
+
+    <section class="card" id="cap2">
+      <div class="card-head">
+        <h3>Capitolo 2 — Processi e fasi della scelta</h3>
+        <div class="links">
+          <a href="mappa-cap2.html">Apri mappa</a>
+        </div>
+      </div>
+      <p class="takeaway">Come si costruisce la scelta nel corso di vita (FCPM) e come si prevedono i comportamenti (TPB) lungo le fasi acquisto→consumo→spreco.</p>
+      <div class="kw"><span class="k">FCPM</span><span class="k">TPB</span><span class="k">fasi della scelta</span></div>
+    </section>
+    
+
+    <section class="card" id="cap3">
+      <div class="card-head">
+        <h3>Capitolo 3 — Fattori cognitivi</h3>
+        <div class="links">
+          <a href="mappa-cap3.html">Apri mappa</a>
+        </div>
+      </div>
+      <p class="takeaway">Competenze (food literacy), motivi (food motives) e atteggiamenti (espliciti/impliciti) che orientano decisioni e intenzioni.</p>
+      <div class="kw"><span class="k">food literacy</span><span class="k">FCQ/SUSFCQ</span><span class="k">atteggiamenti</span></div>
+    </section>
+    
+
+    <section class="card" id="cap4">
+      <div class="card-head">
+        <h3>Capitolo 4 — Fattori emotivi</h3>
+        <div class="links">
+          <a href="mappa-cap4.html">Apri mappa</a>
+        </div>
+      </div>
+      <p class="takeaway">Mangiare emotivo e regolazione emotiva; piacere alimentare; emozioni anticipate e autocontrollo come leve per il cambiamento.</p>
+      <div class="kw"><span class="k">emotional eating</span><span class="k">regolazione emotiva</span><span class="k">emozioni anticipate</span></div>
+    </section>
+    
+
+    <section class="card" id="cap5">
+      <div class="card-head">
+        <h3>Capitolo 5 — Norme, identità e valori</h3>
+        <div class="links">
+          <a href="mappa-cap5.html">Apri mappa</a>
+        </div>
+      </div>
+      <p class="takeaway">Influenza sociale sul consumo (facilitazione, impression management, modellamento), norme e identità alimentari; valori personali.</p>
+      <div class="kw"><span class="k">norme sociali</span><span class="k">identità</span><span class="k">valori (Schwartz)</span></div>
+    </section>
+    
+
+    <section class="card" id="cap6">
+      <div class="card-head">
+        <h3>Capitolo 6 — Abitudini e cambiamento dei comportamenti</h3>
+        <div class="links">
+          <a href="mappa-cap6.html">Apri mappa</a>
+        </div>
+      </div>
+      <p class="takeaway">Automaticità e resistenza al cambiamento; stadi del cambiamento; autoefficacia, piani ‘se… allora…’, goal setting e nudging.</p>
+      <div class="kw"><span class="k">abitudini</span><span class="k">autoefficacia</span><span class="k">implementazione/nudging</span></div>
+    </section>
+    
+
+    <section class="card" id="cap7">
+      <div class="card-head">
+        <h3>Capitolo 7 — Comunicare la sana alimentazione</h3>
+        <div class="links">
+          <a href="mappa-cap7.html">Apri mappa</a>
+        </div>
+      </div>
+      <p class="takeaway">Persuasione e cambiamento: ELM, emozioni (paura/rabbia/reattanza), caratteristiche della fonte (credibilità, somiglianza), influencer/celebrità.</p>
+      <div class="kw"><span class="k">ELM</span><span class="k">reattanza</span><span class="k">credibilità della fonte</span></div>
+    </section>
+    
+
+    <section class="card" id="cap8">
+      <div class="card-head">
+        <h3>Capitolo 8 — Tipologie di messaggi</h3>
+        <div class="links">
+          <a href="mappa-cap8.html">Apri mappa</a>
+        </div>
+      </div>
+      <p class="takeaway">Tipi di messaggi per salute/benessere/ambiente, edonici e emotivi; rischi di sovraccarico informativo; esempi empirici.</p>
+      <div class="kw"><span class="k">health vs wellness</span><span class="k">messaggi edonici</span><span class="k">sovraccarico cognitivo</span></div>
+    </section>
+    
+
+    <section class="card" id="cap9">
+      <div class="card-head">
+        <h3>Capitolo 9 — Caratteristiche del destinatario</h3>
+        <div class="links">
+          <a href="mappa-cap9.html">Apri mappa</a>
+        </div>
+      </div>
+      <p class="takeaway">Profilazione e comunicazione mirata/personalizzata; focus regolatorio e ‘fit’; ruolo di motivi, atteggiamenti e autoefficacia.</p>
+      <div class="kw"><span class="k">profilazione</span><span class="k">focus regolatorio</span><span class="k">personalizzazione</span></div>
+    </section>
+    
+
+    <section class="card" id="cap10">
+      <div class="card-head">
+        <h3>Capitolo 10 — Comunicazione digitale e IA</h3>
+        <div class="links">
+          <a href="mappa-cap10.html">Apri mappa</a>
+        </div>
+      </div>
+      <p class="takeaway">Modelli psicosociali tradotti in sistemi data-driven: predittori probabilistici, selezione adattiva dei messaggi, chatbot; rischi/opportunità.</p>
+      <div class="kw"><span class="k">GCM/RL</span><span class="k">chatbot</span><span class="k">etica/trasparenza</span></div>
+    </section>
+    
+      </div>
+    </section>
+  </main>
+
+  <div class="footer">
+    <b>Nota:</b> i link “Apri mappa” assumono che i file <code>mappa-capN.html</code> siano nella stessa cartella (root GitHub Pages).
+  </div>
+</body>
+</html>
